@@ -284,6 +284,9 @@
   @media (max-width: 760px) { .req-band { padding: 32px 0 56px; } .req-list { padding: 4px 18px; } .req-list li { grid-template-columns: 30px 1fr; gap: 14px; padding: 18px 0; } .req-n { width: 28px; height: 28px; font-size: 13px; } .req-t { font-size: 17px; padding-top: 2px; } .req-opt { grid-template-columns: 24px 1fr; gap: 10px; } }
   .top-banner { background: #78B63F; color: #fff; text-align: center; font: 600 14px/1.3 var(--sans); letter-spacing: .01em; padding: 9px 16px; }
   .elig-note { margin-top: 20px; padding: 16px 20px; background: #F1F8EA; border-radius: 4px; color: var(--ink); font-size: 16px; line-height: 1.5; }
+  .req-ex-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
+  .req-ex-list li { display: grid; grid-template-columns: 20px 1fr; gap: 8px; font-size: 15px; line-height: 1.55; padding: 0 !important; border: 0 !important; margin: 0 !important; }
+  .ex-k { font-weight: 600; color: var(--accent); }
 </style>
 </head>
 <body>
@@ -334,10 +337,16 @@
         <li><span class="req-n">3</span><span class="req-t">Provide screenshots showing sign-in protection is enabled for company email and CRM (MFA, 2FA, SSO, authenticator app, passkey, PIN, or biometrics).</span></li>
         <li><span class="req-n">4</span><span class="req-t">Require screens to lock when unattended (setting, written policy, or company instruction).</span></li>
         <li><span class="req-n">5</span><span class="req-t">Your offboarding checklist to show that you have a defined process to promptly and consistently remove access when staff leave.</span></li>
-        <li><span class="req-n">6</span><div class="req-t">Document protection (choose one)
+        <li><span class="req-n">6</span><div class="req-t">CRM settings. For deal-processing roles, choose one:
           <div class="req-opts">
-            <div class="req-opt"><span class="opt-k">A</span><div><strong>Documents are view-only.</strong> Non-management staff can view documents but can&rsquo;t download them.</div></div>
-            <div class="req-opt"><span class="opt-k">B</span><div><strong>Documents are downloadable.</strong> Non-management staff can download documents if you use one of the <a href="/download-safeguards/">acceptable safeguards</a>.</div></div>
+            <div class="req-opt"><span class="opt-k">1</span><div>Attachments are view-only.</div></div>
+            <div class="req-opt"><span class="opt-k">2</span><div>Allow downloads, but with safeguards. Some examples:
+              <ul class="req-ex-list">
+                <li><span class="ex-k">A</span><span>Watermark documents. Any provider is acceptable.</span></li>
+                <li><span class="ex-k">B</span><span>Browser controls that block access to personal email and cloud storage sites, two common ways employees transfer company files to themselves.</span></li>
+                <li><span class="ex-k">C</span><span>Virtual desktops that prevent files from being transferred outside the company&rsquo;s environment.</span></li>
+              </ul>
+            </div></div>
           </div>
         </div></li>
       </ol>
